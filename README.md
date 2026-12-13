@@ -6,7 +6,7 @@ The question we carry through every chapter: ridership is falling, what should M
 
 **Read the book:** https://lshpaner.github.io/excel_to_python/
 
-Copyright 2026 Leon Shpaner. All rights reserved. Shared for readers of the book; not for redistribution.
+Copyright 2026 Leonid Shpaner. All rights reserved. Shared for readers of the book; not for redistribution.
 
 ## Layout
 
